@@ -1,12 +1,10 @@
 ---
 name: moonshot-evaluator
-description: 'Determine whether a proposed project qualifies as a true moonshot by
-  testing against three required components: huge problem, radical solution, and enabling
-  technology.'
+description: 'Determine whether a proposed project qualifies as a true moonshot by testing against three required components: huge problem, radical solution, and enabling technology.'
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - moonshot-evaluator
 - transformation
